@@ -26,6 +26,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 		</assets>
 		<summary lang="en_GB">Arcade (Daphne)</summary>
+		<description lang="ca_ES">DAPHNE és un emulador multiarcade de LaserDisc que permet jugar a la versió original en LaserDisc en un PC.</description>
 		<description lang="cs_CZ">DAPHNE je emulátor několika arkádových automatů s LaserDiscem, který umožňuje hrát původní verze pro LaserDisc na PC.</description>
 		<description lang="da_DK">DAPHNE er en multi-arcade LaserDisc-emulator, der muliggør afspilning af den originale LaserDisc-version på en pc.</description>
 		<description lang="de_DE">DAPHNE ist ein Multi-Arcade-LaserDisc-Emulator, mit dem man die Original-LaserDisc-Version auf dem PC spielen kann.</description>
