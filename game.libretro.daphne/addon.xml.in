@@ -36,7 +36,7 @@
 		<description lang="it_IT">DAPHNE è un emulatore LaserDisc multi-arcade che consente di riprodurre la versione originale di LaserDisc su un PC.</description>
 		<description lang="ru_RU">DAPHNE — это многоплатформный эмулятор LaserDisc, позволяющий играть в оригинальную версию LaserDisc на ПК.</description>
 		<description lang="sl_SI">DAPHNE je multi-arkadni emulator LaserDisc, ki omogoča predvajanje izvirne različice LaserDisc na osebnem računalniku.</description>
-		<description lang="sv_SE">DAPHNE är en LaserDisc-emulator som låter dig spela den ursprungliga LaserDisc-versionen på en PC.</description>
+		<description lang="sv_SE">DAPHNE är en LaserDisc-emulator för flera arkadspel som låter dig spela originalversionerna på en dator.</description>
 		<description lang="zh_CN">DAPHNE 是一个多街机 LaserDisc 模拟器，可以在 PC 上播放原始 LaserDisc 版本。</description>
 	</extension>
 </addon>
